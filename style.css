@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #4361ee;
+    --primary-hover: #3f37c9;
+    --dark-bg: #2b2d42;
+    --light-bg: #f8f9fa;
+    --text-main: #2b2d42;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-main);
+    background-color: var(--light-bg);
+}
+
+/* Fundo da tela de Login */
+.bg-login {
+    background: linear-gradient(135deg, #4361ee 0%, #3f37c9 100%) !important;
+}
+
+/* Navbar do Dashboard */
+.bg-dark-custom {
+    background-color: var(--dark-bg) !important;
+}
+
+.hover-white:hover {
+    color: #fff !important;
+}
+
+/* Inputs e Grupos de Input */
+.form-control, .input-group-text {
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    border-color: #dee2e6;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--primary-color);
+}
+
+.input-group:focus-within .input-group-text,
+.input-group:focus-within .form-control,
+.input-group:focus-within .btn {
+    border-color: var(--primary-color);
+}
+
+/* Botões */
+.btn {
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(67, 97, 238, 0.2);
+}
+
+/* Tabela */
+.table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.table td {
+    padding: 1rem 1.5rem !important;
+}
+
+/* Botões de Ação da Tabela (Apenas Ícones) */
+.btn-acao {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+}
